@@ -4,7 +4,7 @@
 @font-face{font-family:Pretendard;src:url(fonts/Pretendard-Bold.ttf);font-weight:700}
 :root{--navy:#0A1A38;--pow:#ADC7E9;--pale:#EEF3FA;--sun:#FFC20D}
 *{box-sizing:border-box;margin:0}
-body{font-family:'Geom','Pretendard','Noto Sans Thai','Noto Sans KR',sans-serif;font-size:17px;line-height:1.65;color:var(--navy);background:#fff}
+body{font-family:'Geom','Pretendard','Noto Sans Thai','Noto Sans SC','Microsoft YaHei','PingFang SC','Noto Sans KR',sans-serif;font-size:17px;line-height:1.65;color:var(--navy);background:#fff}
 .wrap{max-width:860px;margin:0 auto;padding:0 20px}
 header.top{background:var(--navy);padding:14px 0}
 header.top nav{display:flex;flex-wrap:wrap;gap:6px 14px}
