@@ -1,0 +1,30 @@
+@font-face{font-family:Geom;src:url(fonts/Geom-Medium.ttf);font-weight:500}
+@font-face{font-family:Geom;src:url(fonts/Geom-Bold.ttf);font-weight:700}
+@font-face{font-family:Pretendard;src:url(fonts/Pretendard-Regular.ttf);font-weight:400}
+@font-face{font-family:Pretendard;src:url(fonts/Pretendard-Bold.ttf);font-weight:700}
+:root{--navy:#0A1A38;--pow:#ADC7E9;--pale:#EEF3FA;--sun:#FFC20D}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Geom','Pretendard','Noto Sans Thai','Noto Sans KR',sans-serif;font-size:17px;line-height:1.65;color:var(--navy);background:#fff}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header.top{background:var(--navy);padding:14px 0}
+header.top nav{display:flex;flex-wrap:wrap;gap:6px 14px}
+header.top a{color:var(--pow);font-size:14px;text-decoration:none}
+header.top a.on{color:#fff;font-weight:700}
+.hero{background:var(--navy);color:#fff;padding:36px 0 52px}
+.hero h1{font-size:34px;line-height:1.3;font-weight:700;max-width:760px}
+.hero p{margin-top:16px;color:#DCE7F5;max-width:640px}
+.btn{display:inline-block;margin-top:26px;background:var(--sun);color:#000;font-weight:700;padding:14px 26px;border-radius:8px;text-decoration:none}
+section{padding:34px 0}
+h2{font-size:26px;line-height:1.3;margin-bottom:16px}
+ol.steps{padding-left:22px}ol.steps li{margin-bottom:10px}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th{background:var(--navy);color:#fff;text-align:left;padding:10px 12px;font-weight:500}
+td{padding:10px 12px;border-bottom:1px solid #D5DFEE;vertical-align:top}
+td.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:#2A3B5C;margin-top:10px}
+.faq{background:var(--pale)}
+.faq h3{font-size:17px;margin:14px 0 4px}
+a.link{color:var(--navy);font-weight:700}
+footer{padding:26px 0;font-size:14px;color:#2A3B5C;border-top:1px solid #D5DFEE}
+.guide h2{font-size:21px;margin:26px 0 8px}.guide p,.guide li{margin-bottom:8px}.guide ul{padding-left:22px}
+@media(max-width:600px){.hero h1{font-size:26px}h2{font-size:22px}}
